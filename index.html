@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dell Inventory Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Dell Inventory Management System</h1>
+            <p>Inventory Monitoring Dashboard</p>
+            <h3 id="count"></h3>
+        </header>
+
+        <div class="controls">
+
+            <div class="box">
+                <h3>Add Product</h3>
+                <input type="text" id="addInput" placeholder="Enter Product Name">
+                <button onclick="addProduct()">Add Product</button>
+            </div>
+
+            <div class="box">
+                <h3>Remove Product</h3>
+                <input type="text" id="removeInput" placeholder="Enter Product Name">
+                <button onclick="removeProduct()">Remove Product</button>
+            </div>
+
+            <div class="box">
+                <h3>Check Availability</h3>
+                <input type="text" id="checkInput" placeholder="Enter Product Name">
+                <button onclick="checkAvailability()">Check Stock</button>
+            </div>
+
+            <div class="box">
+                <h3>Search Product</h3>
+                <input type="text" id="searchInput" placeholder="Search Product">
+                <button onclick="searchProduct()">Search</button>
+            </div>
+
+        </div>
+
+        <div class="center">
+            <button class="display-btn" onclick="displayInventory()">
+                Display Inventory
+            </button>
+        </div>
+
+        <p id="message"></p>
+
+        <h2>Available Products</h2>
+
+        <div id="inventoryList" class="inventory-grid"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
